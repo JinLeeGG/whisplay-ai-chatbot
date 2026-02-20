@@ -8,7 +8,7 @@
     "index-knowledge": "node -r ts-node/register -r tsconfig-paths/register dist/index-knowledge.js",
     "upgrade-env": "node -r ts-node/register -r tsconfig-paths/register dist/upgrade-env.js",
     "postinstall": "patch-package",
-    "test:ollama": "ts-node -r tsconfig-paths/register src/test/ollama-text-test.ts",
+    "test:ollama": "ts-node --transpile-only -r tsconfig-paths/register src/test/ollama-text-test.ts",
     "rag:index": "ts-node -r tsconfig-paths/register src/test/rag-test.ts index",
     "rag:search": "ts-node -r tsconfig-paths/register src/test/rag-test.ts search",
     "test": "echo \"Error: no test specified\" && exit 1"
